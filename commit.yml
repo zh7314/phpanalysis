@@ -2,13 +2,70 @@
 branches: {
   }
 fileChange:
+  /.gitignore:
+    newFile: !uuid '936ce146dc3e1e5991c7fb7a950a93fd6bca9f92'
+    oldFile: null
+  /LICENSE:
+    newFile: !uuid '532985f998dd5b163c7f431a0534bf5e49808c95'
+    oldFile: null
   /README.en.md:
-    newFile: !uuid 'a5c6a18e7d22065a41056c5f2c851e035170e58b'
-    oldFile: null
+    newFile: null
+    oldFile: !uuid 'a5c6a18e7d22065a41056c5f2c851e035170e58b'
   /README.md:
-    newFile: !uuid '71c8a81548b030a25fc54bc4966f4b15dbfaf96c'
+    newFile: !uuid 'da354d5acba3e65c7ab3b1963a992d944012c57c'
+    oldFile: !uuid '71c8a81548b030a25fc54bc4966f4b15dbfaf96c'
+  /composer.json:
+    newFile: !uuid '25c502556f56415659834867e7115f26002cb9ff'
     oldFile: null
-gitCommitId: !uuid '0ee2e1331eecc2ed0468b433510046f6e47957db'
+  /src:
+    newFile: !uuid 'd8c65c34fbea14ef5b6818d57b7d8c6314ca76cc'
+    oldFile: null
+  /src/dict:
+    newFile: !uuid 'c49825500a1ad1bdf8c1b7629e42cfc2df318af0'
+    oldFile: null
+  /src/dict/base_dic_full.dic:
+    newFile: !uuid 'caf6c8f6b16028be0827d1fd849cbfe56384340e'
+    oldFile: null
+  /src/dict/not-build:
+    newFile: !uuid 'd08001c66d8f19d14022bb31b1c784577805d52a'
+    oldFile: null
+  /src/dict/not-build/base_dic_full.txt:
+    newFile: !uuid '4827c4b3e3edcc6d551461f6e2afabdf8c045def'
+    oldFile: null
+  /src/dict/readme.txt:
+    newFile: !uuid '97ecaf36e643681e601d7b33c565a78ae8bb65d7'
+    oldFile: null
+  /src/dict/words_addons.dic:
+    newFile: !uuid 'f640b3814a473d7965262b80698b229c9f678e51'
+    oldFile: null
+  /src/phpanalysis.class.php:
+    newFile: !uuid 'ee4e1702eb03ac65071b1153a0397da58dcd8d7f'
+    oldFile: null
+  /src/readme:
+    newFile: !uuid '4c12a2208731705aa11cf2ed01b453729460db19'
+    oldFile: null
+  /src/readme/license.txt:
+    newFile: !uuid '81b55d91ff0d545de2dd5aa213434cc05d39d48e'
+    oldFile: null
+  /src/readme/readme.txt:
+    newFile: !uuid 'eb01cb8ca6a0b5bd40c11cb5c87393e5dd6dfead'
+    oldFile: null
+  /tests:
+    newFile: !uuid '00554ef26a80a53123740ada2694d4c671b688bd'
+    oldFile: null
+  /tests/Function.php:
+    newFile: !uuid '7c32b5a5c40c84b3895ebe015a0394cc41ccf197'
+    oldFile: null
+  /tests/demo.php:
+    newFile: !uuid '4a841be97319a21c6aa9b297c82cd2a3c4ad7f1b'
+    oldFile: null
+  /tests/dict_build.php:
+    newFile: !uuid '1037c48d7aae0a3094accaf86131de0290c39caf'
+    oldFile: null
+  /tests/test.php:
+    newFile: !uuid '5abee56ca9ce2f882bd1c05ae0be9409b8dafe76'
+    oldFile: null
+gitCommitId: !uuid '3fc80a970111854809a877cc6e2d8762ea8ea036'
 renames: {
   }
-revisionId: 1
+revisionId: 2
